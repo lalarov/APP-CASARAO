@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Casarão",
+    "slug": "casarao-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo_1.png",
+    "scheme": "casarao",
+    "splash": {
+      "image": "./assets/logo_1.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4A0C0C"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo_1.png",
+        "backgroundColor": "#4A0C0C"
+      },
+      "package": "com.casarao.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/logo_1.png"
+    }
+  }
+}
